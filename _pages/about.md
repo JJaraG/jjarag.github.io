@@ -14,7 +14,7 @@ About me
 
 <p align="justify">Welcome to my research webpage!</p>
 
-<p align="justify"> I am a geophysicist using <b>seismogeodesy</b> to understand the <b>Earth's deformation</b> and <b>earthquakes</b>. Currently, I am a postdoctoral fellow at the <a href="http://www.gfz-potsdam.de/en/">GFZ</a>  <a href="http://www.gfz-potsdam.de/en/section/seismic-hazard-and-risk-dynamics/overview">Seismic Hazard and Risk Dynamics team</a>, in Potsdam, Germany. </p>
+<p align="justify"> I am a geophysicist using <b>seismogeodesy</b> to understand the <b>Earth's deformation</b> and <b>earthquakes</b>. Currently, I am a researcher at the <a href="http://www.gfz-potsdam.de/en/">GFZ</a>  <a href="http://www.gfz-potsdam.de/en/section/seismic-hazard-and-risk-dynamics/overview">Seismic Hazard and Risk Dynamics team</a>, in Potsdam, Germany. </p>
 
 Research Interests
 ======
