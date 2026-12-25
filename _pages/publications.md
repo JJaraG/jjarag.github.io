@@ -9,7 +9,7 @@ author_profile: true
 **Submitted Articles and Work in Progress**<br>
 
 [- Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
-**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/master/files/articles/Jara26.pdf) <i>Under review in Science Advances</i>
+**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara26.pdf) <i>Under review in Science Advances</i>
 
 [- Subduction parameters controlling the occurrence of shallow and deep slow-slip events revealed by machine learning](https://doi.org/10.22541/essoar.176296793.37188670/v1)<br>
 Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176296793.37188670/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf) <i>Under review in JGR</i>
@@ -18,7 +18,7 @@ Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Under review at Nature Geoscience</i>.
 
 [- Capturing the epistemic uncertainty in subduction earthquake rupture parameters](https://doi.org/10.22541/essoar.176826292.23872368/v1)<br>
-Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. & Jünemann, R. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.176826292.23872368/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/master/files/articles/Monse26.pdf) <i>Under review at BSSA</i>.
+Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. & Jünemann, R. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.176826292.23872368/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf) <i>Under review at BSSA</i>.
 
 **Published**<br>
 
