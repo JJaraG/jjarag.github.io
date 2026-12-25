@@ -56,7 +56,7 @@ Bouchon, M., Guillot, S., Marsan, D., Socquet, A., **Jara, J.**, & Renard, F.  <
 **Jara, J.**, Bruhat, L., Thomas, M. Y., Antoine, S. L., Okubo, K., Rougier, E., Rosakis, A. J., Sammis, C. G., Klinger, Y., Jolivet, R., & Bhat, H. S. <i>PRSA</i>. **2021**, 477(2255). doi:10.1098/rspa.2021.0364. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara21.pdf)
 
 [11. Seismogenic Potential of the Main Himalayan Thrust Constrained by Coupling Segmentation and Earthquake Scaling](https://doi.org/10.1029/2021GL093106)<br>
-Michel, S., Jolivet, R., Rollins, C., **Jara, J.**, & Dal Zilio, L. <i>GRL</i>. **2021**, 521, 46-59. doi:10.1029/2021GL093106. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Michel21.pdf)
+Michel, S., Jolivet, R., Rollins, C., **Jara, J.**, & Dal Zilio, L. <i>GRL</i>. **2021**, 48(13), e2021GL093106. doi:10.1029/2021GL093106. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Michel21.pdf)
 
 [10. Seismic and Aseismic Fault Slip During the Initiation Phase of the 2017 Mw = 6.9 Valparaíso Earthquake.](https://doi.org/10.1029/2020GL091916)<br>
 Caballero, E., Chounet, A., Duputel, Z., **Jara, J.**, Twardzik, C., & Jolivet, R.  <i>GRL</i>, **2021**, 48(6), 1–11. doi:10.1029/2020GL091916. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Caballero21.pdf)

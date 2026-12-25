@@ -45,7 +45,7 @@ author_profile: true
 Bouchon, M., Marsan, D., **Jara, J.**, Socquet, A., Campillo, M., & Perfettini, H.  <i>GRL</i>. **2018**, 45(11), 5454–5460. doi:10.1029/2018GL078350. 
 
 [Seismogenic Potential of the Main Himalayan Thrust Constrained by Coupling Segmentation and Earthquake Scaling](https://doi.org/10.1029/2021GL093106)<br>
-Michel, S., Jolivet, R., Rollins, C., **Jara, J.**, & Dal Zilio, L. <i>GRL</i>. **2021**, 521, 46-59. doi:10.1029/2021GL093106. 
+Michel, S., Jolivet, R., Rollins, C., **Jara, J.**, & Dal Zilio, L. <i>GRL</i>. **2021**, 48(13), e2021GL093106. doi:10.1029/2021GL093106. 
 
 [Seismogenic potential of northern Chile subduction zone](https://doi.org/10.1785/0120220142)<br>
 Michel, S., Jolivet, R., **Jara, J.** & Rollins, C. <i>BSSA</i>. **2023**, 113(3), 1013-1024. doi:10.1785/0120220142. 
