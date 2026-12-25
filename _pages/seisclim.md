@@ -4,7 +4,7 @@ permalink: /seisclim/
 author_profile: true
 ---
 
-SEISCLIM - "Seismoctectonics and climate: challenges bridging scales"
+SEISCLIM - "Seismotectonics and climate: challenges bridging scales"
 ======
 
 <div style="display:flex; justify-content:center; align-items:flex-start; gap:20px; margin:15px 0 20px 0; flex-wrap:wrap;">
