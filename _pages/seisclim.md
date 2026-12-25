@@ -17,7 +17,7 @@ SEISCLIM - "Seismotectonics and climate: challenges bridging scales"
 
   <!-- SEISCLIM image -->
   <div style="flex:1; max-width:420px; text-align:center;">
-    <img src="/images/research/seisclim.pdf"
+    <img src="/images/research/seisclim.png"
          style="width:100%; height:auto; display:block; margin:0 auto; border:1px solid #ddd; border-radius:10px; background:#fff;">
   </div>
 
