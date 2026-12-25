@@ -25,7 +25,7 @@ Education
 Academic Appointments
 ======
 
-- 2025/10 - 2030/09. Seismic Hazard and Risk Dynamics Team. GFZ, Potsdam, Germany.<br>
+- 2025/10 - 2030/10. Seismic Hazard and Risk Dynamics Team. GFZ, Potsdam, Germany.<br>
 Group Leader and Principal Investigator of SEISCLIM project
 
 - 2025/01 - 2025/09. Geomechanics and Scientific Drilling Team. GFZ, Potsdam, Germany.<br>
@@ -40,12 +40,13 @@ Postdoctoral Researcher.
 - 2013/11 - 2018/03. ISTErre, Grenoble-Alpes University, Grenoble, France.<br>
 Graduate Research Assistant.
  
-- 2010/03 - 2013/10. Geophysics Department, University of Chile, Santiago, Chile.<br>
+- 2010 - 2012. Geophysics Department, University of Chile, Santiago, Chile.<br>
 Research assistant.
  
 Grants and Fellowships
 ======
 - 2025 - 2030. Pioneering Research - Exploring the Unknown Unknown. Volkswagen Foundation.
-- 2022 - 2026. POF-V GFZ Field Mission Program. 
+- 2025 - 2026. POF-V GFZ Field Mission Program. 
+- 2023 - 2024. POF-V GFZ Field Mission Program. 
 - 2022 - 2024. Marie Curie Fellowship, EU Commission. 
-- 2013 - 2018. Becas Chile, four year fellowship for international graduate studies
+- 2013 - 2017. Becas Chile, four year fellowship for international graduate studies
