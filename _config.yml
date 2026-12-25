@@ -21,7 +21,7 @@ baseurl                  : "" # the subpath of your site, e.g. "/blog"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Yop.jpeg"
+  avatar           : "jorge_jara_gnss.jpg"
   name             : "Jorge Jara"
   bio              : "Seismogeodesist, Researcher at GFZ, Potsdam"
   location         : "Potsdam, Germany"
