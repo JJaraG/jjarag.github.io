@@ -50,8 +50,8 @@ Michel, S., Jolivet, R., Rollins, C., **Jara, J.**, & Dal Zilio, L. <i>GRL</i>. 
 [Seismogenic potential of northern Chile subduction zone](https://doi.org/10.1785/0120220142)<br>
 Michel, S., Jolivet, R., **Jara, J.** & Rollins, C. <i>BSSA</i>. **2023**, 113(3), 1013-1024. doi:10.1785/0120220142. 
 
-[Update of the Seismogenic Potential of the Upper Rhine Graben Southern Region](https://doi.org/10.5194/nhess-24-163-2024)<br>
-Michel, S., Duverger, C., Bollinger, L., **Jara, J.** & Jolivet, R. <i>NHESS</i>. **2023**, 24, 163–177. doi:10.5194/nhess-24-163-2024. 
+[Update on the Seismogenic Potential of the Upper Rhine Graben Southern Region](https://doi.org/10.5194/nhess-24-163-2024)<br>
+Michel, S., Duverger, C., Bollinger, L., **Jara, J.** & Jolivet, R. <i>NHESS</i>. **2024**, 24, 163–177. doi:10.5194/nhess-24-163-2024. 
 
 [The 2022 Mw 6.0 Gölyaka-Düzce earthquake: an example of a medium-sized earthquake in a fault zone early in its seismic cycle](https://doi.org/10.5194/se-14-1103-2023)<br>
 Martínez-Garzón, P., Becker, D., **Jara, J.**, Chen, X., Kwiatek, G., & Bohnhoff, M. <i>Solid Earth</i>. **2023**, 14(10), 1103–1121. doi:10.5194/se-14-1103-2023. 
