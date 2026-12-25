@@ -45,7 +45,7 @@ Research assistant.
  
 Grants and Fellowships
 ======
-- 2027. Program-Oriented Funding, GFZ. PATACLISMO, northern Patagonia, Chile.
+- 2027\. Program-Oriented Funding, GFZ. PATACLISMO, northern Patagonia, Chile.
 - 2025 - 2030. Pioneering Research - Exploring the Unknown Unknown. Volkswagen Foundation.
 - 2023 - 2027. Program-Oriented Funding, GFZ. SEISMENET, North Anatolian Fault.
 - 2022 - 2024. Marie Curie Fellowship, EU Commission. 
