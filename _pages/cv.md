@@ -16,7 +16,7 @@ redirect_from:
 Education
 ======
 
-- 2013 - 2018. Ph.D. Earth Sciences, Grenoble-Alpes University
+- 2013 - 2018. Ph.D. Solid Earth, Grenoble-Alpes University
 
 - 2011 - 2013. M.Sc. Geophysics, Universidad de Chile
 
@@ -37,7 +37,7 @@ MSCA Postdoctoral Fellow.
 - 2018/04 - 2022/10. Laboratoire de Géologie. École Normale Supérieure, Paris, France.<br>
 Postdoctoral Researcher.
 
-- 2013/11 - 2018/03. ISTErre, Grenoble-Alpes University, Grenoble, France.<br>
+- 2013/11 - 2018/03. ISTerre, Grenoble-Alpes University, Grenoble, France.<br>
 Graduate Research Assistant.
  
 - 2010 - 2012. Geophysics Department, University of Chile, Santiago, Chile.<br>
@@ -50,3 +50,7 @@ Grants and Fellowships
 - 2023 - 2024. POF-V GFZ Field Mission Program. 
 - 2022 - 2024. Marie Curie Fellowship, EU Commission. 
 - 2013 - 2017. Becas Chile, four year fellowship for international graduate studies
+
+Scientific Service
+======
+- 2026 - present. Elected member of the Scientific Council. GFZ, Potsdam, Germany.
