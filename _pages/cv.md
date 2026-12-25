@@ -47,5 +47,5 @@ Grants and Fellowships
 ======
 - 2025 - 2030. Pioneering Research - Exploring the Unknown Unknown. Volkswagen Foundation.
 - 2022 - 2026. POF-V GFZ Field Mission Program. 
-- 2022 - 2024. Marie Curie Fellowship, EU Comission. 
+- 2022 - 2024. Marie Curie Fellowship, EU Commission. 
 - 2013 - 2018. Becas Chile, four year fellowship for international graduate studies
