@@ -56,7 +56,7 @@ Field maintenance at the Princess Islands, off Istanbul, and the usual work in I
 
 
 <!-- Torineto 2025 -->
-<h2 style="margin-top:30px;">Worshop FrenSZ Field excursion, Italie </h2>
+<h2 style="margin-top:30px;">Workshop FrenSZ Field excursion, Italy </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 May 2025
 </p>
