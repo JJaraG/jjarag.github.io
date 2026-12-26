@@ -90,6 +90,9 @@ Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, 
 [Detecting millimetric slow slip events along the North Anatolian Fault with GNSS](https://doi.org/10.1029/2024GL111428)<br>
 Özdemir, A., **Jara, J.**, Doğan, U., Jolivet, R., Çakir, Z., Nocquet, J.-M., Ergintav, S. & Bilham, R. <i>GRL</i>. **2025**, 52, e2024GL111428. doi:10.1029/2024GL111428.
 
+[Impact of geodetic information, subduction zone segmentation and slow-slip events in probabilistic seismic hazard: a case study for Costa Rica](https://doi.org/10.1093/gji/ggaf204)<br>
+Arroyo-Solórzano, M., **Jara, J.**, Weatherill, G., González, A., Hidalgo-Leiva, D. A. & Cotton, F. <i>GJI</i>. **2025**, 242, 1–33. doi:10.1093/gji/ggaf204.
+
 [Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
 Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770.
 

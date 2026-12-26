@@ -72,5 +72,8 @@ Martínez-Garzón, P., Becker, D., **Jara, J.**, Chen, X., Kwiatek, G., & Bohnho
 [Progressive eastward rupture of the Main Marmara fault toward Istanbul](https://doi.org/10.1126/science.adz0072)<br>
 Martínez-Garzón, P., Chen, X., Becker, D., Núñez-Jara, S., Kartal, R. F., Türker, E., Dresen, G., Ben-Zion, Y., **Jara, J.**, Cotton, F., Kadirioglu, F. T., Kılıç, T. & Bohnhoff, M. <i>Science</i>. **2026**, 391(6783), 379–383. doi:10.1126/science.adz0072.
 
+[Slow slip events in the northern Colombian Pacific subduction zone](https://doi.org/10.22541/essoar.15003730/v1)<br>
+Cortés, D., **Jara, J.**, León, S. & Vargas, C. A. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.15003730/v1. <i>Under review in GRL</i>
+
 Anatomy of a seismic damage zone surrounding an aseismically creeping fault segment – the İsmetpaşa section of the North Anatolian Fault Zone<br>
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JGR: Solid Earth</i>, <i>accepted pending minor revision</i>.
