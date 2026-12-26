@@ -14,10 +14,10 @@ author_profile: true
 [- Anatomy of damaged fault zone by aseismically driven seismicity]<br>
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Under review at Nature Geoscience</i>.
 
-[- Capturing the epistemic uncertainty in subduction earthquake rupture parameters](https://doi.org/10.22541/essoar.176826292.23872368/v1)<br>
-Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. & Jünemann, R. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.176826292.23872368/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf) <i>Under review at BSSA</i>.
-
 **Published**<br>
+
+[25. Capturing the epistemic uncertainty in subduction earthquake rupture parameters](https://doi.org/10.1785/0120260018)<br>
+Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. G. F. & Jünemann, R. <i>BSSA</i>. **2026**, 116(5), 2038–2054. doi:10.1785/0120260018. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf)
 
 [24. Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
 Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf)
