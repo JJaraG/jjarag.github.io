@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 <!-- Patagonia 2026 -->
-<h2 style="margin-top:30px;">Exploratory fieldwork in Patagonia, Chile </h2>
+<h2 id="patagonia-2026" style="margin-top:30px;">Exploratory fieldwork in Patagonia, Chile </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 October 2026
 </p>
@@ -85,7 +85,7 @@ Exploration of sites to install stations as part of the SEISCLIM project, and se
 </p>
 
 <!-- StatSei14 2026 -->
-<h2 style="margin-top:30px;">StatSei14, Santiago, Chile </h2>
+<h2 id="statsei14" style="margin-top:30px;">StatSei14, Santiago, Chile </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 October 2026
 </p>
@@ -119,7 +119,7 @@ October 2026
 </p>
 
 <!-- Ismetpasa September 2026 -->
-<h2 style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
+<h2 id="ismetpasa-september-2026" style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 September 2026
 </p>
@@ -168,7 +168,7 @@ Field maintenance of the Ismetpasa network, with M.Sc. Angelique Marck.
 </p>
 
 <!-- EGU 2026 -->
-<h2 style="margin-top:30px;">EGU, Vienna, Austria </h2>
+<h2 id="egu-2026" style="margin-top:30px;">EGU, Vienna, Austria </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 May 2026
 </p>
@@ -192,7 +192,7 @@ EGU 2026, Vienna, Austria. Presentation on the SEISCLIM project.
 </p>
 
 <!-- Ismetpasa 2026 -->
-<h2 style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
+<h2 id="ismetpasa-april-2026" style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
 April 2026
 </p>

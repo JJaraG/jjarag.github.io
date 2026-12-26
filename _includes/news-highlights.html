@@ -1,0 +1,12 @@
+<div class="news-cards">
+{% for card in site.data.news.highlights %}
+<a class="news-card" href="{{ card.link }}">
+<img src="/images/news/{{ card.image }}" alt="{{ card.alt }}">
+<span class="news-card__body">
+<span class="news-card__label">{{ card.label }}</span>
+<span class="news-card__title">{{ card.title }}</span>
+<span class="news-card__text">{{ card.text }}</span>
+</span>
+</a>
+{% endfor %}
+</div>

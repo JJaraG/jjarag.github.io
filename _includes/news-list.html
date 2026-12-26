@@ -1,0 +1,9 @@
+<div class="news-list">
+{% for item in include.items %}
+<div class="news-item">
+<span class="news-item__date">{{ item.date }}</span>
+<span class="news-tag news-tag--{{ item.tag | downcase }}">{{ item.tag }}</span>
+<span class="news-item__text">{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+</div>
+{% endfor %}
+</div>
