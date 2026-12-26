@@ -1,0 +1,131 @@
+# News on the home page and on /news/.
+#
+# highlights: the three pictures on the home page.
+#   label, title, text, link, image (file in images/news/, 900 x 600), alt: required.
+# items: newest first. One or two short sentences each.
+#   date, year, tag, text: required. text accepts Markdown links.
+#   tag: Paper, Fieldwork, Talk, Event, People or Project.
+#   home: true shows the item on the home page too. Keep six or seven there.
+
+highlights:
+  # Remove after 31 January 2027, with the open position on /seisclim/ and /research-group/.
+  - label: "Open position"
+    title: "Ph.D. in seismic hazard and climate change"
+    text: "36 months at GFZ Potsdam, within SEISCLIM. <b>Apply by 31 January 2027.</b>"
+    link: "/seisclim/#open-positions"
+    image: "phd_seisclim.jpg"
+    alt: "Fieldwork for SEISCLIM in Patagonia, Chile"
+  - label: "Science Advances, in press"
+    title: "Dehydration reactions trigger slow slip"
+    text: "In nine subduction zones, slow slip clusters near 100 °C and 450 °C, where rocks release water."
+    link: "https://doi.org/10.22541/essoar.176337015.59445929/v1"
+    image: "slow_slip.jpg"
+    alt: "Pressure and temperature of slow slip events in nine subduction zones"
+  - label: "Science, 2026"
+    title: "Marmara earthquakes advance toward Istanbul"
+    text: "The 2025 M<sub>w</sub> 6.2 event extends a ~15-year eastward series, close to a segment that could host an M ~7."
+    link: "https://doi.org/10.1126/science.adz0072"
+    image: "marmara.jpg"
+    alt: "Station on the Princes Islands, in the Sea of Marmara"
+
+items:
+  - date: "Dec 2026"
+    year: 2026
+    tag: "Event"
+    home: true
+    text: "Submit your abstract to our EGU 2027 session, [TS3.8 Seismic and aseismic fault deformation](https://meetingorganizer.copernicus.org/EGU27/session/60188). **Deadline: 12 January 2027, 13:00 CET.**"
+  - date: "Oct 2026"
+    year: 2026
+    tag: "Fieldwork"
+    home: true
+    text: "Scouting sites for SEISCLIM stations in [Patagonia, Chile](/photos/#patagonia-2026), with Ludovic Bodet."
+  - date: "Oct 2026"
+    year: 2026
+    tag: "Talk"
+    home: true
+    text: "SEISCLIM presented at [StatSei14](/photos/#statsei14) in Santiago, Chile, with Pablo Iturrieta."
+  - date: "Oct 2026"
+    year: 2026
+    tag: "Paper"
+    home: true
+    text: "Rupture velocity is the [main source of uncertainty in the simulated shaking](https://doi.org/10.1785/0120260018) of the 2015 Illapel earthquake, Chile. Study led by Angélica Buenrostro (*BSSA*)."
+  - date: "Sep 2026"
+    year: 2026
+    tag: "Fieldwork"
+    home: true
+    text: "Maintenance of our network on the creeping North Anatolian Fault in [Ismetpaşa, Türkiye](/photos/#ismetpasa-september-2026), with Angelique Marck."
+  - date: "Jun 2026"
+    year: 2026
+    tag: "Paper"
+    home: true
+    text: "Slow slip favors [gently dipping, slowly converging, fluid-rich subduction zones](https://doi.org/10.1029/2026JB033770). Study led by Mario Arroyo-Solórzano (*JGR: Solid Earth*)."
+  - date: "2026"
+    year: 2026
+    tag: "People"
+    home: true
+    text: "Pablo Iturrieta joins [the group](/research-group/) as a SEISCLIM postdoc, working on seismic hazard and numerical modeling."
+  - date: "May 2026"
+    year: 2026
+    tag: "Paper"
+    text: "New preprint: [slow slip events in the northern Colombian Pacific](https://doi.org/10.22541/essoar.15003730/v1), led by Diego Cortés."
+  - date: "May 2026"
+    year: 2026
+    tag: "Paper"
+    text: "[The Coupling Cloud](https://doi.org/10.26443/seismica.v5i1.2314), a community database of megathrust coupling models, is out in *Seismica*."
+  - date: "May 2026"
+    year: 2026
+    tag: "Talk"
+    text: "SEISCLIM presented at [EGU 2026](/photos/#egu-2026) in Vienna, Austria."
+  - date: "Apr 2026"
+    year: 2026
+    tag: "Fieldwork"
+    text: "Maintenance of the [Ismetpaşa network](/photos/#ismetpasa-april-2026), Türkiye, with Angelique Marck and Joel Szrek."
+  - date: "Jan 2026"
+    year: 2026
+    tag: "Paper"
+    text: "New preprint led by Angélica Buenrostro on the uncertainty in earthquake rupture parameters, now [published in *BSSA*](https://doi.org/10.1785/0120260018)."
+
+  - date: "Dec 2025"
+    year: 2025
+    tag: "Paper"
+    text: "[Water vapor and precipitation in Chile](https://doi.org/10.1029/2025GL119095): 15 to 27 years of GNSS data show how their coupling varies with latitude (*GRL*)."
+  - date: "Dec 2025"
+    year: 2025
+    tag: "Paper"
+    text: "[Progressive eastward rupture of the Main Marmara fault toward Istanbul](https://doi.org/10.1126/science.adz0072), published in *Science*."
+  - date: "Dec 2025"
+    year: 2025
+    tag: "Event"
+    text: "Call for abstracts for our EGU 2026 session, [TS1.8 Seismic and aseismic fault deformation](https://www.egu26.eu/session/56660), with L. Dal Zilio, A. Bonnelye, P. Martínez-Garzón, and S. Michel."
+  - date: "Nov 2025"
+    year: 2025
+    tag: "Paper"
+    text: "New preprint: [metamorphic dehydration reactions trigger slow slip events](https://doi.org/10.22541/essoar.176337015.59445929/v1), now in press in *Science Advances*."
+  - date: "Nov 2025"
+    year: 2025
+    tag: "Paper"
+    text: "New preprint led by Mario Arroyo-Solórzano: [machine learning and slow slip events](https://doi.org/10.22541/essoar.176296793.37188670/v1), now [published in *JGR: Solid Earth*](https://doi.org/10.1029/2026JB033770)."
+  - date: "Nov 2025"
+    year: 2025
+    tag: "People"
+    text: "Call for a two-year SEISCLIM postdoc, closed on 12 December 2025."
+  - date: "Oct 2025"
+    year: 2025
+    tag: "Project"
+    text: "[SEISCLIM](/seisclim/) starts at GFZ Potsdam: how climate change affects seismic hazard, funded by the [Volkswagen Foundation](https://www.volkswagenstiftung.de/en/funding/funding-offer/pioneering-research-exploring-unknown-unknown)."
+  - date: "Aug 2025"
+    year: 2025
+    tag: "Paper"
+    text: "Mario Arroyo-Solórzano brings [slow slip and geodetic data into the seismic hazard of Costa Rica](https://doi.org/10.1093/gji/ggaf204) (*GJI*)."
+  - date: "Jul 2025"
+    year: 2025
+    tag: "Talk"
+    text: "Invited talk on dehydration reactions and slow slip at [FRENSZ 2025](https://frensz-2025.sciencesconf.org), Sampeyre, Italy."
+  - date: "May 2025"
+    year: 2025
+    tag: "Talk"
+    text: "EGU 2025, Vienna: [my talk](https://meetingorganizer.copernicus.org/EGU25/EGU25-11371.html), and posters by [Mario Arroyo-Solórzano](https://meetingorganizer.copernicus.org/EGU25/EGU25-7255.html) and [Angélica Buenrostro](https://meetingorganizer.copernicus.org/EGU25/EGU25-6860.html)."
+  - date: "Mar 2025"
+    year: 2025
+    tag: "Paper"
+    text: "Alpay Özdemir detects a M<sub>w</sub> 4.8 [slow slip event on the North Anatolian Fault](https://doi.org/10.1029/2024GL111428) with GNSS (*GRL*)."
