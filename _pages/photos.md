@@ -81,7 +81,7 @@ October 2026
 </div>
 
 <p style="font-size:0.75em; color:#666; text-align:justify; margin-top:6px;">
-Exploration of sites to install stations as part of the SEISCLIM project, and seismic noise measurements, with Dr. Ludovic Bodet.
+Exploration of sites to install stations as part of the SEISCLIM project, and seismic noise measurements, with Prof. Dr. Ludovic Bodet.
 </p>
 
 <!-- StatSei14 2026 -->
