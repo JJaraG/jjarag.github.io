@@ -50,14 +50,37 @@ Rain, snow, ice, and groundwater continuously change the weight that the Earth's
   </p>
 </div>
 
-What we do
+Research areas
 ======
 
-<ul>
-  <li><b>Observe.</b> We use geodesy and seismology to follow the water cycle and the activity of faults.</li>
-  <li><b>Understand.</b> We combine observations and mechanical models to learn how faults respond to changes at the surface.</li>
-  <li><b>Assess.</b> We explore what these interactions mean for seismic hazard in a changing climate.</li>
-</ul>
+<style>
+.ra-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 1em 0 1.5em; }
+.ra-cards .ra-card { display: block; padding: 12px 14px; border: 1px solid #ddd; border-radius: 8px; background: #fff; color: inherit; text-decoration: none; }
+.ra-cards a.ra-card:hover { border-color: #52adc8; }
+.ra-cards .ra-card__label { display: block; font-size: 0.8em; font-weight: bold; color: #666; }
+.ra-cards .ra-card__title { display: block; font-weight: bold; line-height: 1.25; }
+.ra-cards a .ra-card__title { text-decoration: underline; }
+.ra-cards .ra-card__text { display: block; margin-top: 6px; font-size: 0.8em; line-height: 1.4; color: #666; }
+@media (max-width: 600px) { .ra-cards { grid-template-columns: 1fr; gap: 10px; } }
+</style>
+
+<div class="ra-cards">
+  <a class="ra-card" href="/seisclim/observations/">
+    <span class="ra-card__label">RA1</span>
+    <span class="ra-card__title">Observations</span>
+    <span class="ra-card__text">We use geodesy and seismology to follow the water cycle and the activity of faults.</span>
+  </a>
+  <a class="ra-card" href="/seisclim/fault-mechanics/">
+    <span class="ra-card__label">RA2</span>
+    <span class="ra-card__title">Fault mechanics and hydrological loading</span>
+    <span class="ra-card__text">We combine observations and mechanical models to learn how faults respond to changes at the surface.</span>
+  </a>
+  <div class="ra-card">
+    <span class="ra-card__label">RA3</span>
+    <span class="ra-card__title">Climate change and seismic hazard</span>
+    <span class="ra-card__text">We explore what these interactions mean for seismic hazard in a changing climate.</span>
+  </div>
+</div>
 
 <p align="justify">
 We work in regions where active faults and a changing water cycle meet: Türkiye, Chile, and Spain. You can read about the results that led to this project in <a href="/research/hydro">Hydro-meteorological forcing and seismic hazard</a>.
