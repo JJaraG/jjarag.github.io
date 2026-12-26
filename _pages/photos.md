@@ -5,6 +5,85 @@ permalink: /photos/
 author_profile: true
 ---
 
+<!-- Patagonia 2026 -->
+<h2 style="margin-top:30px;">Exploratory fieldwork in Patagonia, Chile </h2>
+<p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
+October 2026
+</p>
+<div style="
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:16px;
+  margin:15px 0 8px 0;
+  background:#fff;
+">
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata1.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:20% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata2.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:50% 60%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata3.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:70% 70%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata4.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:60% 45%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata5.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:50% 88%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata6.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:center 60%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata8.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:38% 40%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata11.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:2% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata7.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:75% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata10.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:62% 70%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata12.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:center 40%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/pata9.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:20% 50%; background:#fff;">
+  </div>
+
+</div>
+
+<p style="font-size:0.75em; color:#666; text-align:justify; margin-top:6px;">
+Exploration of sites to install stations as part of the SEISCLIM project, and seismic noise measurements, with Dr. Ludovic Bodet.
+</p>
+
 <!-- StatSei14 2026 -->
 <h2 style="margin-top:30px;">StatSei14, Santiago, Chile </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
