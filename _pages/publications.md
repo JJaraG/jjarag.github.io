@@ -22,6 +22,9 @@ Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. & Jünemann, R. <i>ESS
 
 **Published**<br>
 
+[23. The Coupling Cloud: A community database of megathrust kinematic coupling models](https://doi.org/10.26443/seismica.v5i1.2314)<br>
+Oryan, B., Gabriel, A.-A., …, **Jara, J.**, et al. <i>Seismica</i>. **2026**, 5(1), 1–16. doi:10.26443/seismica.v5i1.2314. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Oryan26.pdf)
+
 [22. Atmospheric water vapor and precipitation coupling in southwestern South America](https://doi.org/10.1029/2025GL119095)<br>
 Valenzuela, R., **Jara, J.** & Martinez-Villalobos, C. <i>GRL</i>. **2025**, 52, e2025GL119095. doi:10.1029/2025GL119095. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Valenzuela25.pdf)
 
