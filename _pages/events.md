@@ -37,10 +37,10 @@ Events
 Outreach
 ======
 
-- 2023: Talk: "Lessons of Turkish earthquakes and their relationship with Chile". Rocadictos, radio programme, University of Chile. In Spanish. [URL](https://radio.uchile.cl/programas/rocadictos/725122/)
+- 2023: Talk: "Lessons from Earthquakes in Türkiye and Their Relation to Chile". Rocadictos, radio programme, University of Chile. In Spanish. [URL](https://open.spotify.com/episode/14xTSOu5kHA4vc83sxxRpf)
 
-- 2021: Talk: Earthquakes cannot be predicted (yet)!!!!. Podcast Ta' Tamblando. In Spanish. [URL](https://www.youtube.com/watch?app=desktop&v=KR0PufJ-QyM)
+- 2021: Talk: "Earthquakes Cannot (Yet) Be Predicted!". Podcast Ta' Temblando. In Spanish. [URL](https://www.youtube.com/watch?app=desktop&v=KR0PufJ-QyM)
 
-- 2020: Talk "Earthquake nucleation phase and its prediction, mythe or reality? Geocharlas T3. In Spanish [URL](https://geocharlast3.weebly.com/may-2020.html)
+- 2020: Talk: "The Nucleation Phase of Earthquakes and Its Prediction: Myth or Reality?". Geocharlas T3. In Spanish. [URL](https://www.youtube.com/watch?v=RG7a8KnD-cQ)
 
-- 2020: Talk "What is the earthquake nucleation phase?". Rocadictos, radio programme, University of Chile. In Spanish. [URL](https://radio.uchile.cl/programas/rocadictos/589812/)
+- 2020: Talk: "What Is the Nucleation Phase of Earthquakes?". Rocadictos, radio programme, University of Chile. In Spanish. [URL](https://uchile.cl/agenda/164562/programa-rocadictos-que-es-la-fase-de-nucleacion-de-los-terremotos)
