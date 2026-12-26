@@ -35,3 +35,6 @@ Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, 
 
 [Atmospheric water vapor and precipitation coupling in southwestern South America](https://doi.org/10.1029/2025GL119095)<br>
 Valenzuela, R., **Jara, J.** & Martinez-Villalobos, C. <i>GRL</i>. **2025**, 52, e2025GL119095. doi:10.1029/2025GL119095.
+
+Anatomy of a seismic damage zone surrounding an aseismically creeping fault segment – the İsmetpaşa section of the North Anatolian Fault Zone<br>
+Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JGR: Solid Earth</i>, <i>accepted pending minor revision</i>.

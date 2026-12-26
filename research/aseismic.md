@@ -93,5 +93,14 @@ Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, 
 [Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
 Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770.
 
+[The Coupling Cloud: A community database of megathrust kinematic coupling models](https://doi.org/10.26443/seismica.v5i1.2314)<br>
+Oryan, B., Gabriel, A.-A., …, **Jara, J.**, et al. <i>Seismica</i>. **2026**, 5(1), 1–16. doi:10.26443/seismica.v5i1.2314.
+
+[Slow slip events in the northern Colombian Pacific subduction zone](https://doi.org/10.22541/essoar.15003730/v1)<br>
+Cortés, D., **Jara, J.**, León, S. & Vargas, C. A. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.15003730/v1. <i>Under review in GRL</i>
+
 [Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
-**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1.
+**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>Science Advances</i>. **2027**, in press.
+
+Anatomy of a seismic damage zone surrounding an aseismically creeping fault segment – the İsmetpaşa section of the North Anatolian Fault Zone<br>
+Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JGR: Solid Earth</i>, <i>accepted pending minor revision</i>.
