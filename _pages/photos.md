@@ -54,8 +54,8 @@ October 2026
   </div>
 
   <div style="background:#fff;">
-    <img src="/files/photos/pata11.jpeg"
-         style="width:100%; height:141px; object-fit:cover; object-position:2% center; background:#fff;">
+    <img src="/files/photos/pata13.jpeg"
+         style="width:100%; height:141px; object-fit:cover; object-position:78% 60%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
