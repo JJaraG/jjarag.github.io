@@ -20,16 +20,21 @@ current:
         place: "GFZ, Potsdam, Germany"
         with: "P. Martínez-Garzón"
         topic: "Slow slip events along the central North Anatolian Fault"
+        link: "https://www.gfz.de/en/staff/angelique.marck"
+        photo: "marck.jpg"
       - name: "Mario Arroyo-Solórzano"
         years: "2024 - 2027"
         place: "GFZ, Potsdam, Germany"
         with: "F. Cotton"
         topic: "Slow slip events, subduction zones, and probabilistic seismic hazard"
+        link: "https://www.gfz.de/en/staff/mario.andres.arroyo.solorzano/sec26"
+        photo: "arroyo.jpg"
       - name: "Angélica M. Buenrostro"
         years: "2024 - 2027"
         place: "Pontificia Universidad Católica de Chile"
         with: "J. Crempien"
         topic: "Uncertainty in rupture models of subduction earthquakes"
+        link: "https://www.gfz.de/en/staff/angelica.monserrat.buenrostro.orozco/sec26"
 
 former:
   - role: "Postdoctoral researchers"
@@ -39,6 +44,8 @@ former:
         place: "ENS, Paris, France"
         with: "H. S. Bhat"
         topic: "Effects of hydro-meteorological extreme events on fault slip"
+        link: "https://scholar.google.co.in/citations?user=atkiJ00AAAAJ&hl=en"
+        photo: "gupta.jpg"
 
   - role: "Ph.D. candidates"
     people:
@@ -47,6 +54,8 @@ former:
         place: "YTU, Istanbul, Türkiye"
         with: "U. Doğan"
         topic: "Detection of slow slip events along the North Anatolian Fault with GNSS"
+        link: "https://abys.adiyaman.edu.tr/alpay-ozdemir-1095/"
+        photo: "ozdemir.jpg"
 
   - role: "M.Sc. students"
     people:
