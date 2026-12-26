@@ -45,6 +45,10 @@ I have extended this perspective on fault segmentation to continental strike-sli
 </p>
 
 <p align="justify">
+More recently, we studied the Main Marmara Fault, the part of the North Anatolian Fault that runs beneath the Sea of Marmara. By combining the evolution of M &gt; 5 earthquakes, their rupture dynamics, and aftershock patterns, we showed that the 2025 M<sub>w</sub> 6.2 earthquake, the largest on this fault in more than 60 years, is part of a series of events that has partially ruptured the fault eastward over the last ~15 years. Some of the most recent seismicity lies near the Princes Islands segment, south of Istanbul, which is presumably locked and could generate an M ~7 earthquake (<a href="https://doi.org/10.1126/science.adz0072">Martínez-Garzón et al., 2026</a>).
+</p>
+
+<p align="justify">
 Overall, this body of work shows that the traditional definition of seismic gaps, which focuses mainly on recurrence time and along-strike segmentation, is incomplete. Seismogenic zones are also segmented with depth, and this vertical structure plays a key role in controlling rupture dynamics and seismic hazard. Accounting for both along-strike and along-dip segmentation is therefore essential for a more realistic assessment of earthquake hazard and for understanding how tectonic systems evolve through the seismic cycle.
 </p>
 <div style="clear:both;"></div>
