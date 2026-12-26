@@ -63,4 +63,4 @@ Martínez-Garzón, P., Becker, D., **Jara, J.**, Chen, X., Kwiatek, G., & Bohnho
 Arroyo-Solórzano, M., **Jara, J.**, Weatherill, G., González, A., Hidalgo-Leiva, D. A. & Cotton, F. <i>GJI</i>. **2025**, 242, 1–33. doi:10.1093/gji/ggaf204.
 
 [Progressive eastward rupture of the Main Marmara fault toward Istanbul](https://doi.org/10.1126/science.adz0072)<br>
-Martínez-Garzón, P., Chen, X., Becker, D., Núñez-Jara, S., Kartal, R. F., Türker, E., Dresen, G., Ben-Zion, Y., **Jara, J.**, Cotton, F., Kadirioglu, F. T., Kılıç, T. & Bohnhoff, M. <i>Science</i>. **2025**, online ahead of print. doi:10.1126/science.adz0072.
+Martínez-Garzón, P., Chen, X., Becker, D., Núñez-Jara, S., Kartal, R. F., Türker, E., Dresen, G., Ben-Zion, Y., **Jara, J.**, Cotton, F., Kadirioglu, F. T., Kılıç, T. & Bohnhoff, M. <i>Science</i>. **2026**, 391(6783), 379–383. doi:10.1126/science.adz0072.
