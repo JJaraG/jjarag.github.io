@@ -5,6 +5,56 @@ permalink: /photos/
 author_profile: true
 ---
 
+<!-- Ismetpasa 2026 -->
+<h2 style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
+<p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
+April 2026
+</p>
+<div style="
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:16px;
+  margin:15px 0 8px 0;
+  background:#fff;
+">
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme40.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:10% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme41.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:center 85%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme42.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:8% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme43.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:95% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme44.jpeg"
+         style="width:100%; height:220px; object-fit:cover; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme45.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:95% 90%; background:#fff;">
+  </div>
+
+</div>
+
+<p style="font-size:0.75em; color:#666; text-align:justify; margin-top:6px;">
+Field maintenance of the Ismetpasa network, with M.Sc. Angelique Marck and M.Sc. Joel Szrek.
+</p>
+
+
 <!-- Princess Island and Istempasa 2025 -->
 <h2 style="margin-top:30px;">Field maintenance at the Princess Islands and Ismetpasa networks.</h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
