@@ -22,7 +22,4 @@ main:
     url: /events/       
 
   - title: "Photos"
-    url: /photos/       
-
-  - title: "Contact"
-    url: /contact/
+    url: /photos/
