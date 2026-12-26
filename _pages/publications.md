@@ -11,9 +11,6 @@ author_profile: true
 [- Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
 **Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara26.pdf) <i>Under review in Science Advances</i>
 
-[- Subduction parameters controlling the occurrence of shallow and deep slow-slip events revealed by machine learning](https://doi.org/10.22541/essoar.176296793.37188670/v1)<br>
-Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176296793.37188670/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf) <i>Under review in JGR</i>
-
 [- Anatomy of damaged fault zone by aseismically driven seismicity]<br>
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Under review at Nature Geoscience</i>.
 
@@ -21,6 +18,9 @@ Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Und
 Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. & Jünemann, R. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.176826292.23872368/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf) <i>Under review at BSSA</i>.
 
 **Published**<br>
+
+[24. Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
+Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf)
 
 [23. The Coupling Cloud: A community database of megathrust kinematic coupling models](https://doi.org/10.26443/seismica.v5i1.2314)<br>
 Oryan, B., Gabriel, A.-A., …, **Jara, J.**, et al. <i>Seismica</i>. **2026**, 5(1), 1–16. doi:10.26443/seismica.v5i1.2314. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Oryan26.pdf)
