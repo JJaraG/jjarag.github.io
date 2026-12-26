@@ -204,15 +204,6 @@
   .visible-links {
     display: table;
 
-    @include breakpoint($large) {
-      font-size: 0.9em; /* nine tabs have to fit in one line */
-
-      a {
-        margin-left: 0.8rem;
-        margin-right: 0.8rem;
-      }
-    }
-
     li {
       display: table-cell;
       vertical-align: middle;

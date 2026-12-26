@@ -139,6 +139,25 @@
   }
 }
 
+.author__contact {
+  margin: 10px 0 0;
+
+  @include breakpoint($large) {
+    margin-top: 5px;
+  }
+
+  a {
+    padding: 2px 5px 2px 0;
+    color: inherit;
+    font-size: $type-size-5;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
 .author__updated {
   margin: 10px 0 0;
   color: $gray;
