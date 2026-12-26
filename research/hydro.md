@@ -28,7 +28,7 @@ author_profile: true
 Bontemps, N., Lacroix, P., Larose, E., **Jara, J.**, & Taipe, E. <i>Nat. Commun</i>. **2020**, 11(1), 1–10. doi:10.1038/s41467-020-14445-3. 
 
 [Daily to centennial behavior of aseismic slip along the central section of the North Anatolian Fault](https://doi.org/10.1029/2022JB026018)<br> 
-Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z. & Ergintav, S. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018. 
+Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z., Ergintav, S. & Dubernet, P. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018. 
 
 [Detecting millimetric slow slip events along the North Anatolian Fault with GNSS](https://doi.org/10.1029/2024GL111428)<br>
 Özdemir, A., **Jara, J.**, Doğan, U., Jolivet, R., Çakir, Z., Nocquet, J.-M., Ergintav, S. & Bilham, R. <i>GRL</i>. **2025**, 52, e2024GL111428. doi:10.1029/2024GL111428. 
