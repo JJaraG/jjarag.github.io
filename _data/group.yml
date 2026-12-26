@@ -1,0 +1,73 @@
+# People on /research-group/. One block per person.
+#   name, years, place: required.
+#   with, topic, link: optional; leave them out if not known.
+#   photo: file name inside images/team/ (square picture). Without it, the page shows placeholder.svg.
+
+current:
+  - role: "Postdoctoral researchers"
+    people:
+      - name: "Dr. Pablo Iturrieta"
+        years: "2026 - 2028"
+        place: "GFZ, Potsdam, Germany"
+        topic: "Seismic hazard and numerical modeling, SEISCLIM project"
+        link: "https://www.gfz.de/en/staff/pablo.iturrieta.rebolledo/sec26"
+
+  - role: "Ph.D. candidates"
+    people:
+      - name: "Angelique Marck"
+        years: "2025 - 2028"
+        place: "GFZ, Potsdam, Germany"
+        with: "P. Martínez-Garzón"
+        topic: "Slow slip events along the central North Anatolian Fault"
+      - name: "Mario Arroyo-Solórzano"
+        years: "2024 - 2027"
+        place: "GFZ, Potsdam, Germany"
+        with: "F. Cotton"
+        topic: "Slow slip events, subduction zones, and probabilistic seismic hazard"
+      - name: "Angélica M. Buenrostro"
+        years: "2024 - 2027"
+        place: "Pontificia Universidad Católica de Chile"
+        with: "J. Crempien"
+        topic: "Uncertainty in rupture models of subduction earthquakes"
+
+former:
+  - role: "Postdoctoral researchers"
+    people:
+      - name: "Ankit Gupta"
+        years: "2024 - 2026"
+        place: "ENS, Paris, France"
+        with: "H. S. Bhat"
+        topic: "Effects of hydro-meteorological extreme events on fault slip"
+
+  - role: "Ph.D. candidates"
+    people:
+      - name: "Alpay Özdemir"
+        years: "2021 - 2023"
+        place: "YTU, Istanbul, Türkiye"
+        with: "U. Doğan"
+        topic: "Detection of slow slip events along the North Anatolian Fault with GNSS"
+      - name: "Emmanuel Caballero"
+        years: "2019 - 2022"
+        place: "ITES, Strasbourg, France"
+        with: "Z. Duputel"
+        topic: "Seismic and aseismic slip before the 2017 Valparaíso earthquake, Chile"
+      - name: "Noélie Bontemps"
+        years: "2018 - 2020"
+        place: "ISTerre, Grenoble, France"
+        with: "P. Lacroix"
+        topic: "Response of a slow-moving landslide to rain and small earthquakes"
+
+  - role: "M.Sc. students"
+    people:
+      - name: "Diego Cortés"
+        years: "2025 - 2026"
+        place: "Universidad Nacional de Colombia, Bogotá, Colombia"
+        with: "C. Vargas"
+        topic: "Slow slip events in the northern Colombian Pacific subduction zone"
+
+  - role: "Undergraduate students"
+    people:
+      - name: "Roxane Ferry"
+        years: "2019"
+        place: "ENS, Paris, France"
+        with: "H. S. Bhat"

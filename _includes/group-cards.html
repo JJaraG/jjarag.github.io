@@ -1,0 +1,14 @@
+{% for section in include.groups %}
+<p class="group-role">{{ section.role }}</p>
+<div class="group-cards">
+{% for person in section.people %}
+<div class="group-card">
+<img src="/images/team/{{ person.photo | default: 'placeholder.svg' }}" alt="{% if person.photo %}{{ person.name }}{% endif %}" loading="lazy">
+<span class="group-card__name">{% if person.link %}<a href="{{ person.link }}" target="_blank">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</span>
+<span class="group-card__years">{{ person.years }}</span>
+{% if person.topic %}<span class="group-card__topic">{{ person.topic }}</span>{% endif %}
+<span class="group-card__place">{{ person.place }}{% if person.with %}<br>With {{ person.with }}{% endif %}</span>
+</div>
+{% endfor %}
+</div>
+{% endfor %}
