@@ -8,13 +8,13 @@ author_profile: true
 
 **Submitted Articles and Work in Progress**<br>
 
-[- Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
-**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara26.pdf) <i>Under review in Science Advances</i>
-
 [- Anatomy of damaged fault zone by aseismically driven seismicity]<br>
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Under review at Nature Geoscience</i>.
 
 **Published**<br>
+
+[26. Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
+**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>Science Advances</i>. **2027**, in press. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara26.pdf)
 
 [25. Capturing the epistemic uncertainty in subduction earthquake rupture parameters](https://doi.org/10.1785/0120260018)<br>
 Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. G. F. & Jünemann, R. <i>BSSA</i>. **2026**, 116(5), 2038–2054. doi:10.1785/0120260018. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf)
