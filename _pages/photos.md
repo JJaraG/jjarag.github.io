@@ -5,6 +5,55 @@ permalink: /photos/
 author_profile: true
 ---
 
+<!-- Ismetpasa September 2026 -->
+<h2 style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
+<p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
+September 2026
+</p>
+<div style="
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:16px;
+  margin:15px 0 8px 0;
+  background:#fff;
+">
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme46.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:63% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme47.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:58% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme48.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:85% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme49.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:55% center; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme50.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:center 85%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/isme51.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:19% center; background:#fff;">
+  </div>
+
+</div>
+
+<p style="font-size:0.75em; color:#666; text-align:justify; margin-top:6px;">
+Field maintenance of the Ismetpasa network, with M.Sc. Angelique Marck.
+</p>
+
 <!-- EGU 2026 -->
 <h2 style="margin-top:30px;">EGU, Vienna, Austria </h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
