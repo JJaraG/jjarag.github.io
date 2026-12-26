@@ -86,14 +86,3 @@ I want students to connect the fundamentals with the Earth they observe. My teac
 <p align="justify">
 Research is part of how I teach. I bring open questions and recent results into the classroom, so that students see how different disciplines look at the same problem and learn to discuss what we do not know yet.
 </p>
-
-Advising and mentoring
-======
-
-<p align="justify">
-Alongside teaching, I am deeply involved in advising and mentoring early-career researchers. I have supervised or co-supervised <strong>1 undergraduate student, 2 master’s students, 5 Ph.D. candidates, and 2 postdoctoral researchers</strong>, within <strong>international collaborations</strong> across <strong>Germany, France, Chile, Türkiye, and Colombia</strong>. These projects address topics ranging from <strong>seismotectonics and aseismic slip</strong> to <strong>seismic hazard and interdisciplinary Earth science research</strong>.
-</p>
-
-<p align="justify">
-Through teaching and mentoring, my objective is to help students and early-career scientists develop <strong>solid quantitative skills</strong>, <strong>scientific independence</strong>, and an <strong>integrated understanding of Earth systems</strong>, while fostering an <strong>open, collaborative, and supportive research environment</strong>.
-</p>
