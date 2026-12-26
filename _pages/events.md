@@ -33,10 +33,6 @@ Events
 - 2020: AGU Fall Meeting. Co-Convener. Session: “S034 The Role of Fluids in Aseismic and Seismic Slip on Faults”. [URL](https://agu.confex.com/agu/fm20/meetingapp.cgi/Session/107654)
 
 - 2020: EGU General Assembly. Convener. Session: “TS5.4 Seismic and Aseismic Slip on Seismogenic Faults”. [URL](https://meetingorganizer.copernicus.org/EGU2020/session/36283)
-
-- 2018: AGU Fall Meeting. Convener. Session: “T52B Seismotectonic Processes Along Active Latin American Margins: Earthquakes and Aseismic Signatures”. [URL](https://agu.confex.com/agu/fm18/meetingapp.cgi/Session/57189)
-
-- 2015 - 2017: Seminars of the “Seismic Cycle and Transient Deformations” team. Organizer. ISTerre, Grenoble, France.
  
 Outreach
 ======
