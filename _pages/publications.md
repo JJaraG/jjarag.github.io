@@ -14,6 +14,24 @@ Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JG
 [- Slow slip events in the northern Colombian Pacific subduction zone](https://doi.org/10.22541/essoar.15003730/v1)<br>
 Cortés, D., **Jara, J.**, León, S. & Vargas, C. A. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.15003730/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Cortes27.pdf) <i>Under review in GRL</i>
 
+\- Sea-level variations and seismicity along the North Anatolian Fault Zone in the Marmara region<br>
+**Jara, J.**, Martínez-Garzón, P., Erkoç, M. H., Doğan, U., Dill, R., Jensen, L., Dobslaw, H. & Cotton, F. <i>In preparation</i>.
+
+\- A decade of slow slip events along the central North Anatolian Fault Zone<br>
+Marck, A., **Jara, J.**, Martínez-Garzón, P., Özdemir, A., Doğan, U., Jolivet, R., Çakır, Z., Ergintav, S. & Bilham, R. <i>In preparation</i>.
+
+\- Assessing the contribution of crustal faults to seismic hazard in Chile<br>
+Iturrieta, P., **Jara, J.**, Weatherill, G., Cembrano, J. & Cotton, F. <i>In preparation</i>.
+
+\- Quantifying aleatory variability in physics-based subduction earthquake simulations<br>
+Buenrostro, A. M., Cotton, F., **Jara, J.**, Jünemann, R., Urrutia, A. & Crempien, J. G. F. <i>In preparation</i>.
+
+\- Spatial variability and drivers of megathrust earthquake energetics<br>
+Arroyo-Solórzano, M., **Jara, J.**, Bindi, D., González, Á. & Cotton, F. <i>In preparation</i>.
+
+\- Fracture energy and friction laws of large earthquakes inferred from near-fault seismograms<br>
+Yao, S., Shanmugasundaram, B., Brantut, N., **Jara, J.**, Aochi, H., Yang, H., Jolivet, R., Bhat, H. S. & Dubernet, P. <i>In preparation</i>.
+
 **Published**<br>
 
 [26. Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
