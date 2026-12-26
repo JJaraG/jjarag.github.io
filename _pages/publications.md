@@ -44,7 +44,7 @@ Arroyo-Solórzano, M., **Jara, J.**, Weatherill, G., González, A., Hidalgo-Leiv
 **Jara, J.**, Jolivet, R., Socquet, A., Comte, D. & Norabuena, E. <i>Seismica</i>. **2024**, 3(1), 1-21. doi:10.26443/seismica.v3i1.980. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jara24.pdf)
 
 [17. Daily to centennial behavior of aseismic slip along the central section of the North Anatolian Fault](https://doi.org/10.1029/2022JB026018)<br> 
-Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z. & Ergintav, S. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jolivet23.pdf)
+Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z., Ergintav, S. & Dubernet, P. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Jolivet23.pdf)
 
 [16. The 2022 Mw 6.0 Gölyaka-Düzce earthquake: an example of a medium-sized earthquake in a fault zone early in its seismic cycle](https://doi.org/10.5194/se-14-1103-2023)<br>
 Martínez-Garzón, P., Becker, D., **Jara, J.**, Chen, X., Kwiatek, G., & Bohnhoff, M. <i>Solid Earth</i>. **2023**, 14(10), 1103–1121. doi:10.5194/se-14-1103-2023. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/MG23.pdf)

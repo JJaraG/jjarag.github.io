@@ -82,7 +82,7 @@ Caballero, E., Chounet, A., Duputel, Z., **Jara, J.**, Twardzik, C., & Jolivet, 
 Bouchon, M., Guillot, S., Marsan, D., Socquet, A., **Jara, J.**, & Renard, F.  <i>Seismica</i>. **2023**, 2(2). doi:10.26443/seismica.v2i2.849.
 
 [Daily to centennial behavior of aseismic slip along the central section of the North Anatolian Fault](https://doi.org/10.1029/2022JB026018)<br> 
-Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z. & Ergintav, S. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018.
+Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, U., Çakir, Z., Ergintav, S. & Dubernet, P. <i>JGR</i>. **2023**, 128(7), 1-35. doi:10.1029/2022JB026018.
 
 [Detection of slow slip events along the southern Peru - northern Chile subduction zone](https://doi.org/10.26443/seismica.v3i1.980)<br>
 **Jara, J.**, Jolivet, R., Socquet, A., Comte, D. & Norabuena, E. <i>Seismica</i>. **2024**, 3(1), 1-21. doi:10.26443/seismica.v3i1.980. 
