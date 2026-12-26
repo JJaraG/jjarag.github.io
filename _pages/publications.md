@@ -11,6 +11,9 @@ author_profile: true
 \- Anatomy of a seismic damage zone surrounding an aseismically creeping fault segment – the İsmetpaşa section of the North Anatolian Fault Zone<br>
 Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JGR: Solid Earth</i>, <i>accepted pending minor revision</i>.
 
+[- Slow slip events in the northern Colombian Pacific subduction zone](https://doi.org/10.22541/essoar.15003730/v1)<br>
+Cortés, D., **Jara, J.**, León, S. & Vargas, C. A. <i>ESSOAr</i>. **2026**, preprint. doi:10.22541/essoar.15003730/v1. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Cortes27.pdf) <i>Under review in GRL</i>
+
 **Published**<br>
 
 [26. Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
