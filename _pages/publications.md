@@ -8,8 +8,8 @@ author_profile: true
 
 **Submitted Articles and Work in Progress**<br>
 
-[- Anatomy of damaged fault zone by aseismically driven seismicity]<br>
-Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Under review at Nature Geoscience</i>.
+\- Anatomy of a seismic damage zone surrounding an aseismically creeping fault segment – the İsmetpaşa section of the North Anatolian Fault Zone<br>
+Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakır, Z. & Jolivet, R. <i>JGR: Solid Earth</i>, <i>accepted pending minor revision</i>.
 
 **Published**<br>
 
