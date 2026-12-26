@@ -54,3 +54,8 @@ Grants and Fellowships
 Scientific Service
 ======
 - 2026 - present. Elected member of the Scientific Council. GFZ, Potsdam, Germany.
+- 2020 - 2027. Convener and co-convener. EGU General Assembly, nine sessions on seismic and aseismic deformation.
+- 2024\. Co-convener. ESC General Assembly, session on preparatory processes of earthquakes.
+- 2023\. Convener. V Colloquium on Geophysical Signatures of Earthquakes and Volcanoes, and workshop "Earthquakes: from Observations to Dynamic Rupture Simulations". Santiago, Chile.
+- 2018 - 2020. Convener and co-convener. AGU Fall Meeting, two sessions on seismic and aseismic deformation.
+- Reviewer. Nature Communications, GRL, EPSL, BSSA, SRL, Tectonics, Scientific Reports, Journal of Geodesy, among others.
