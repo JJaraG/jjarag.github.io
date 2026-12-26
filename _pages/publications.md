@@ -111,3 +111,20 @@ Contreras-Reyes, E., **Jara, J.**, Maksymowicz, A., & Weinrebe, W. <i>J. Geodyn.
 
 [1. Abrupt change in the dip of the subducting plate beneath north Chile.](https://doi.org/10.1038/ngeo1447)<br>
 Contreras-Reyes, E., **Jara, J.**, Grevemeyer, I., Ruiz, S., & Carrizo, D. <i>Nat. Geosci.</i>. **2012**, 5(5), 342–345. doi.org/10.1038/ngeo1447. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/ContrerasReyes12.pdf)
+
+**Datasets**<br>
+
+\- ISMENET: Continuous GNSS observations across the creeping segment of the North Anatolian Fault, Türkiye<br>
+**Jara, J.**, Özdemir, A., Jolivet, R., Çakır, Z., Doğan, U., Ergintav, S. & Martínez-Garzón, P. <i>GFZ Data Services</i>. **2027**.
+
+[- Data and models associated with: “Metamorphic dehydration reactions trigger slow slip events in subduction zones”](https://doi.org/10.5281/zenodo.21224490)<br>
+**Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>Zenodo</i>. **2026**. doi:10.5281/zenodo.21224490.
+
+[- GNSS Data and Model for Colombian SSEs](https://doi.org/10.5281/zenodo.20237851)<br>
+**Jara, J.**, Cortés, D., León, S. & Vargas, C. A. <i>Zenodo</i>. **2026**. doi:10.5281/zenodo.20237851.
+
+[- GNSS data IGS and SOAM, GAMIT](https://doi.org/10.5281/zenodo.7898656)<br>
+**Jara, J.**, Jolivet, R., Socquet, A., Comte, D. & Norabuena, E. <i>Zenodo</i>. **2023**. doi:10.5281/zenodo.7898656.
+
+[- The Ismenet network](https://doi.org/10.17605/OSF.IO/9T3N7)<br>
+Jolivet, R., **Jara, J.** & Çakır, Z. <i>OSF</i>. **2023**. doi:10.17605/OSF.IO/9T3N7.
