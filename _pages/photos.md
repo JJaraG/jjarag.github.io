@@ -5,6 +5,40 @@ permalink: /photos/
 author_profile: true
 ---
 
+<!-- StatSei14 2026 -->
+<h2 style="margin-top:30px;">StatSei14, Santiago, Chile </h2>
+<p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
+October 2026
+</p>
+<div style="
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:16px;
+  margin:15px 0 8px 0;
+  background:#fff;
+">
+
+  <div style="background:#fff;">
+    <img src="/files/photos/statsei1.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:90% 27%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/statsei2.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:90% 27%; background:#fff;">
+  </div>
+
+  <div style="background:#fff;">
+    <img src="/files/photos/statsei3.jpeg"
+         style="width:100%; height:220px; object-fit:cover; object-position:60% 46%; background:#fff;">
+  </div>
+
+</div>
+
+<p style="font-size:0.75em; color:#666; text-align:justify; margin-top:6px;">
+14th International Conference on Statistical Seismology (StatSei14), Santiago, Chile, with Dr. Pablo Iturrieta. Presentation on the SEISCLIM project.
+</p>
+
 <!-- Ismetpasa September 2026 -->
 <h2 style="margin-top:30px;">Field maintenance at the Ismetpasa network.</h2>
 <p style="font-size:0.8em; color:#666; margin-top:-6px; margin-bottom:12px;">
