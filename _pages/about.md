@@ -25,7 +25,7 @@ Research Interests
   <img src="/images/research/portrait_webpage.jpg" style="max-width:100%; height:auto;">
   <p style="font-size:0.7em; color:#666; margin-top:6px; text-align:justify;">
     (Left) GNSS station at the Chungará Lake, northern Chile, 2014.
-    (Right) Me, with one foot on the North Anatolian Fault in Ismetpaşa, Turkey, 2019.
+    (Right) Me, with one foot on the North Anatolian Fault in Ismetpaşa, Türkiye, 2019.
   </p>
 </div>
 
