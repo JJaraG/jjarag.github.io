@@ -90,8 +90,8 @@ Jolivet, R., **Jara, J.**, Dalaison, M., Rouet-Leduc, B., Özdemir, A., Doğan, 
 [Detecting millimetric slow slip events along the North Anatolian Fault with GNSS](https://doi.org/10.1029/2024GL111428)<br>
 Özdemir, A., **Jara, J.**, Doğan, U., Jolivet, R., Çakir, Z., Nocquet, J.-M., Ergintav, S. & Bilham, R. <i>GRL</i>. **2025**, 52, e2024GL111428. doi:10.1029/2024GL111428.
 
-[Subduction parameters controlling the occurrence of shallow and deep slow-slip events revealed by machine learning](https://doi.org/10.22541/essoar.176296793.37188670/v1)<br>
-Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176296793.37188670/v1. 
+[Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
+Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770.
 
 [Metamorphic dehydration reactions trigger slow slip events in subduction zones](https://doi.org/10.22541/essoar.176337015.59445929/v1)<br>
 **Jara, J.**, Soret, M., Jolivet, R., Cubas, N., Maksymowicz, A. & Cotton, F. <i>ESSOAr</i>. **2025**, preprint. doi:10.22541/essoar.176337015.59445929/v1.
