@@ -65,5 +65,8 @@ Arroyo-Solórzano, M., **Jara, J.**, Weatherill, G., González, A., Hidalgo-Leiv
 [Progressive eastward rupture of the Main Marmara fault toward Istanbul](https://doi.org/10.1126/science.adz0072)<br>
 Martínez-Garzón, P., Chen, X., Becker, D., Núñez-Jara, S., Kartal, R. F., Türker, E., Dresen, G., Ben-Zion, Y., **Jara, J.**, Cotton, F., Kadirioglu, F. T., Kılıç, T. & Bohnhoff, M. <i>Science</i>. **2026**, 391(6783), 379–383. doi:10.1126/science.adz0072.
 
+[The Coupling Cloud: A community database of megathrust kinematic coupling models](https://doi.org/10.26443/seismica.v5i1.2314)<br>
+Oryan, B., Gabriel, A.-A., …, **Jara, J.**, et al. <i>Seismica</i>. **2026**, 5(1), 1–16. doi:10.26443/seismica.v5i1.2314.
+
 [Capturing the epistemic uncertainty in subduction earthquake rupture parameters](https://doi.org/10.1785/0120260018)<br>
 Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. G. F. & Jünemann, R. <i>BSSA</i>. **2026**, 116(5), 2038–2054. doi:10.1785/0120260018.
