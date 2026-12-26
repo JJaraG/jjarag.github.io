@@ -75,11 +75,11 @@ Research areas
     <span class="ra-card__title">Fault mechanics and hydrological loading</span>
     <span class="ra-card__text">We combine observations and mechanical models to learn how faults respond to changes at the surface.</span>
   </a>
-  <div class="ra-card">
+  <a class="ra-card" href="/seisclim/hazard/">
     <span class="ra-card__label">RA3</span>
     <span class="ra-card__title">Climate change and seismic hazard</span>
     <span class="ra-card__text">We explore what these interactions mean for seismic hazard in a changing climate.</span>
-  </div>
+  </a>
 </div>
 
 <p align="justify">
