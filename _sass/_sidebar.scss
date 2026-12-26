@@ -139,6 +139,20 @@
   }
 }
 
+.author__updated {
+  margin: 10px 0 0;
+  color: $gray;
+
+  @include breakpoint($large) {
+    margin-top: 20px;
+  }
+
+  // keep month and year on the same line
+  span {
+    white-space: nowrap;
+  }
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
