@@ -46,16 +46,6 @@ former:
         place: "YTU, Istanbul, Türkiye"
         with: "U. Doğan"
         topic: "Detection of slow slip events along the North Anatolian Fault with GNSS"
-      - name: "Emmanuel Caballero"
-        years: "2019 - 2022"
-        place: "ITES, Strasbourg, France"
-        with: "Z. Duputel"
-        topic: "Seismic and aseismic slip before the 2017 Valparaíso earthquake, Chile"
-      - name: "Noélie Bontemps"
-        years: "2018 - 2020"
-        place: "ISTerre, Grenoble, France"
-        with: "P. Lacroix"
-        topic: "Response of a slow-moving landslide to rain and small earthquakes"
 
   - role: "M.Sc. students"
     people:
