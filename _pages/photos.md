@@ -12,7 +12,7 @@ October 2026
 </p>
 <div style="
   display:grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap:16px;
   margin:15px 0 8px 0;
   background:#fff;
@@ -20,62 +20,62 @@ October 2026
 
   <div style="background:#fff;">
     <img src="/files/photos/pata1.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:20% center; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:20% center; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata2.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:50% 60%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:50% 60%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata3.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:70% 70%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:70% 70%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata4.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:60% 45%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:60% 45%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata5.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:50% 88%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:50% 88%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata6.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:center 60%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:center 60%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata8.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:38% 40%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:38% 40%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata11.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:2% center; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:2% center; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata7.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:75% center; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:75% center; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata10.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:62% 70%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:62% 70%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata12.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:center 40%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:center 40%; background:#fff;">
   </div>
 
   <div style="background:#fff;">
     <img src="/files/photos/pata9.jpeg"
-         style="width:100%; height:220px; object-fit:cover; object-position:20% 50%; background:#fff;">
+         style="width:100%; height:141px; object-fit:cover; object-position:20% 50%; background:#fff;">
   </div>
 
 </div>
