@@ -20,7 +20,7 @@ Becker, D., Martínez-Garzón, P., **Jara, J.**, Çakir, Z. & Jolivet, R. <i>Und
 Buenrostro, A. M., Cotton, F., **Jara, J.**, Crempien, J. G. F. & Jünemann, R. <i>BSSA</i>. **2026**, 116(5), 2038–2054. doi:10.1785/0120260018. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Monse26.pdf)
 
 [24. Subduction parameters controlling the occurrence of shallow and deep slow-slip events (SSEs)](https://doi.org/10.1029/2026JB033770)<br>
-Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770. [PDF (preprint)](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf)
+Arroyo-Solórzano, M., Crisosto, L., **Jara, J.**, González, Á. & Cotton, F. <i>JGR: Solid Earth</i>. **2026**, 131(6), e2026JB033770. doi:10.1029/2026JB033770. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Mario26.pdf)
 
 [23. The Coupling Cloud: A community database of megathrust kinematic coupling models](https://doi.org/10.26443/seismica.v5i1.2314)<br>
 Oryan, B., Gabriel, A.-A., …, **Jara, J.**, et al. <i>Seismica</i>. **2026**, 5(1), 1–16. doi:10.26443/seismica.v5i1.2314. [PDF](https://github.com/JJaraG/jjarag.github.io/blob/master/files/articles/Oryan26.pdf)
