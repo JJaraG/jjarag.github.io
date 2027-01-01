@@ -15,10 +15,10 @@ highlights:
     link: "/seisclim/#open-positions"
     image: "phd_seisclim.jpg"
     alt: "Fieldwork for SEISCLIM in Patagonia, Chile"
-  - label: "Science Advances, in press"
+  - label: "Science Advances, 2027"
     title: "Dehydration reactions trigger slow slip"
     text: "In nine subduction zones, slow slip clusters near 100 °C and 450 °C, where rocks release water."
-    link: "https://doi.org/10.22541/essoar.176337015.59445929/v1"
+    link: "https://doi.org/10.1126/sciadv.aed9019"
     image: "slow_slip.jpg"
     alt: "Pressure and temperature of slow slip events in nine subduction zones"
   - label: "Science, 2026"
@@ -100,7 +100,7 @@ items:
   - date: "Nov 2025"
     year: 2025
     tag: "Paper"
-    text: "New preprint: [metamorphic dehydration reactions trigger slow slip events](https://doi.org/10.22541/essoar.176337015.59445929/v1), now in press in *Science Advances*."
+    text: "New preprint: [metamorphic dehydration reactions trigger slow slip events](https://doi.org/10.22541/essoar.176337015.59445929/v1), now [published in *Science Advances*](https://doi.org/10.1126/sciadv.aed9019)."
   - date: "Nov 2025"
     year: 2025
     tag: "Paper"
